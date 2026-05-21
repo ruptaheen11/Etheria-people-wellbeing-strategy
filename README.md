@@ -73,10 +73,10 @@ burnout drivers and workplace wellbeing patterns.
 
 ## 📊 Process Flow Diagrams
 
-**As-Is: Employee Burnout Escalation Flow**
 ![As-Is Process](08_Process_Flow/As_Is_Process_Flow.png)
 
-**To-Be: Employee Well-being Management Flow**
+
+
 ![To-Be Process](08_Process_Flow/To_Be_Process_Flow.png)
 
 
