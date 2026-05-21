@@ -48,7 +48,7 @@ burnout drivers and workplace wellbeing patterns.
 | 5 | Power BI Dashboard | [View](/05_PowerBI_Dashboard/) |
 | 6 | Gap Analysis Report | [View](/06_Gap_Analysis/) |
 | 7 | Jira Project Tracking | [View](/07_Jira_Tracking/) |
-
+| 8 |  Process Flow Diagram | [View](/08_Process_Flow/) |
 ---
 
 ## 🔍 Key Findings
@@ -70,6 +70,15 @@ burnout drivers and workplace wellbeing patterns.
 ## 📊 Dashboard Preview
 
 ![Dashboard_Overview](05_PowerBI_Dashboard/dashboard_screenshots/dashboard_overview.png)
+
+## 📊 Process Flow Diagrams
+
+**As-Is: Employee Burnout Escalation Flow**
+![As-Is Process](08_Process_Flow/As_Is_Process_Flow.png)
+
+**To-Be: Employee Well-being Management Flow**
+![To-Be Process](08_Process_Flow/To_Be_Process_Flow.png)
+
 
 ## ✅ Top Recommendations
 
