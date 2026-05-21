@@ -77,7 +77,7 @@ burnout drivers and workplace wellbeing patterns.
 
 
 
-![To-Be Process](08_Flow_Diagram/To_Be_process_flow.png)
+![To-Be Process](08_Flow_Diagram/To_be_process_flow.png)
 
 
 ## ✅ Top Recommendations
