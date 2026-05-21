@@ -73,11 +73,11 @@ burnout drivers and workplace wellbeing patterns.
 
 ## 📊 Process Flow Diagrams
 
-![As-Is Process](08_Process_Flow/As_Is_Process_Flow.png)
+![As-Is Process](08_Flow_Diagram/As_Is_process_flow.png)
 
 
 
-![To-Be Process](08_Process_Flow/To_Be_Process_Flow.png)
+![To-Be Process](08_Flow_Diagram/To_Be_process_flow.png)
 
 
 ## ✅ Top Recommendations
